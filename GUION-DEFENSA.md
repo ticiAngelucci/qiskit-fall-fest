@@ -32,11 +32,11 @@ La frase de abajo es la que importa. Esta tesina prueba una sola: la seguridad. 
 
 Señalá primero el bit, después el qubit.
 
-«Un bit está en un solo estado: 0 o 1.
+«Un bit es como un interruptor. Está apagado o está prendido. Cero o uno. No hay otra.
 
-Un qubit, hasta que se mide, combina posibilidades. Cuando se mide, sale un resultado. No es una moneda que está en las dos caras al mismo tiempo.
+Un qubit, antes de mirarlo, puede ser una mezcla de las dos cosas. Cuando lo mirás, te responde una sola: cero o uno. No es una moneda parada de canto. Es otra forma de guardar la pregunta, hasta que la preguntás.
 
-Esa diferencia la voy a usar en dos máquinas distintas. IBM estima la probabilidad con muchas mediciones sueltas, los shots. SpinQ lee un ensamble, por resonancia magnética nuclear. No es el mismo tipo de lectura.»
+Con eso alcanza por ahora. Más adelante van a aparecer dos máquinas que miran ese resultado de distinta manera. Hoy no hace falta el detalle.»
 
 ---
 
