@@ -1,87 +1,81 @@
 # Guion de la defensa
 
-Sobre tus diapos de Cuyo Rocket. Unos 30 minutos.
-Hablá mirando a la mesa, no leas la diapo entera.
-
-## Antes de entrar
-
-Hay tres dibujos que dicen más de lo que la tesina puede sostener. No los tapes. Decilos como está escrito abajo.
-
-- La diapo «¿Por qué computación cuántica?» habla de ir más rápido y de grandes volúmenes. Eso es la promesa del área, no tu resultado.
-- La diapo «¿Por qué quantum?» dice que distingue mejor. En tu trabajo no quedó demostrado.
-- La diapo «Demo cuántica» muestra precisión 0,8571, recall 0,8571 y una matriz 50 / 10 / 8 / 52. Eso no está en la tesina. Lo que sí está, sobre 120 casos, es: exactitud 0,8333, precisión 0,7500, recall 1,0000, F1 0,8571. La matriz de esa corrida no se pudo reconstruir. No la leas.
-
-El 70 % y el 30 % del qubit también son un dibujo, no una medición tuya.
+Sobre las 15 diapos finales. Unos 30 minutos.
+Hablá mirando a la mesa. No leas el párrafo entero de cada lámina.
 
 ---
 
-## 1. Portada — Cuyo Rocket
+## 1. Portada
 0:00 · 1 minuto
 
-Señalá el título y presentate.
+«Buen día. Soy Ticiana Angelucci. Esta es la defensa de mi tesina, dirigida por el ingeniero Rodrigo Elgueta, en la Universidad Champagnat.
 
-Decilo así:
-«Buen día. Soy Ticiana Angelucci. Esta es la defensa de mi tesina, dirigida por el ingeniero Rodrigo Elgueta, en la Universidad Champagnat. El proyecto se llama Cuyo Rocket: Quantum Machine Learning aplicado a ciberseguridad. En media hora les cuento el problema, el camino clásico, el camino cuántico, y qué pasó cuando eso salió de la compu y corrió en un equipo de IBM y en un SpinQ.»
+El proyecto se llama Cuyo Rocket: Quantum Machine Learning aplicado a ciberseguridad.
+
+En media hora les cuento por qué vale la pena mirar hacia la computación cuántica, cómo se plantea el problema de un ataque DDoS, qué hizo el camino clásico, qué hizo el camino cuántico, y qué pasó cuando eso salió de la simulación y corrió en IBM y en SpinQ.»
 
 ---
 
 ## 2. Hacia una nueva generación de soluciones
 1:00 · 1 minuto y medio
 
-Señalá el camino: salud, industria, energía, seguridad. Después el chip.
+Señalá el camino y después el candado.
 
-Decilo así:
-«La idea de esta lámina es el horizonte, no el resultado. La computación cuántica se está probando en problemas distintos. El mío es el de la seguridad, el candado del final del camino. No vengo a decir que ya resuelve la salud, la industria o el clima. Vengo a contar qué se puede hacer hoy, con tres qubits, en un problema concreto de tráfico de red.»
+«Esta lámina es el horizonte, no el resultado. Salud, industria, energía, seguridad: hacia ahí puede ir esta tecnología.
+
+La frase de abajo es la que importa. Esta tesina prueba una sola: la seguridad. No vengo a decir que la computación cuántica ya resuelve las otras.»
 
 ---
 
 ## 3. Bit y qubit
 2:30 · 2 minutos y medio
 
-Señalá primero el bit, después el qubit. No te quedes en el 70 y el 30.
+Señalá primero el bit, después el qubit.
 
-Decilo así:
-«Un bit está en un solo estado: 0 o 1. Un qubit se prepara en una superposición. El dibujo pone 70 y 30 para que se vea la idea de probabilidad. Esos porcentajes no son una medición de mi experimento.
+«Un bit está en un solo estado: 0 o 1.
 
-Cuando se mide, sale un resultado. No es una moneda que está en las dos caras al mismo tiempo.
+Un qubit, hasta que se mide, combina posibilidades. Cuando se mide, sale un resultado. No es una moneda que está en las dos caras al mismo tiempo.
 
-Y una diferencia que voy a necesitar después: IBM estima esa probabilidad con muchas mediciones sueltas, los shots. SpinQ lee un ensamble, por resonancia magnética nuclear. No es el mismo tipo de lectura.»
+Esa diferencia la voy a usar en dos máquinas distintas. IBM estima la probabilidad con muchas mediciones sueltas, los shots. SpinQ lee un ensamble, por resonancia magnética nuclear. No es el mismo tipo de lectura.»
 
 ---
 
 ## 4. ¿Por qué computación cuántica?
-5:00 · 1 minuto y medio
+5:00 · 2 minutos y medio
 
-No leas los tres carteles como si fueran tu tesis.
+Leé el subtítulo y después las tres tarjetas, despacio.
 
-Decilo así:
-«Esta lámina es la promesa del campo: problemas difíciles, muchos datos, varias industrias. Yo no demostré ninguna de esas tres frases. Mi tesina no muestra que lo cuántico sea más rápido, ni que analice grandes volúmenes. Al contrario: en el hardware me tuve que quedar en muestras muy chicas, y el clásico fue el que aguantó el archivo grande.
+«El atractivo no es la máquina de hoy. Es la que se está construyendo.
 
-La dejo para decir de dónde sale la pregunta. La respuesta, en mi caso, es más modesta, y llega al final.»
+El bit elige 0 o 1. Varios qubits pueden preparar un estado en el que esas posibilidades conviven, y la interferencia refuerza unas y apaga otras. Así se escribe la información de otra manera.
+
+Ahí aparece el parecido. Dos estados se comparan por cuánto se solapan. Con tres qubits eso se simula sin problema. Con más qubits estables, esa comparación es el motivo para usar la máquina, y no la simulación.
+
+Por eso conviene probarla antes de que sea grande. No para reemplazar lo que ya funciona. Para llegar al equipo de mañana sabiendo qué problema vale la pena llevarle.»
 
 ---
 
 ## 5. Casos de uso
-6:30 · 1 minuto
+7:30 · 1 minuto
 
-Recorré la grilla rápido y parate en ciberseguridad.
+Recorré la grilla rápido. Parate en ciberseguridad.
 
-Decilo así:
-«Se está explorando en salud, finanzas, logística, ambiente y espacio. Yo me quedo en esta: ciberseguridad, detección de amenazas. Y dentro de eso, un ataque que se puede explicar sin ser especialista.»
+«Se está explorando en salud, finanzas, logística, ambiente y espacio. Digo explorando, no que ya esté resuelto.
+
+Yo me quedo en esta: ciberseguridad, detección de amenazas. Y dentro de eso, un ataque que se puede explicar sin ser especialista.»
 
 ---
 
-## 6. Problema de ciberseguridad — DDoS
-8:00 · 3 minutos
+## 6. Problema de ciberseguridad
+8:30 · 2 minutos y medio
 
 Señalá las compus verdes, después las rojas, después el servidor.
 
-Decilo así:
-«Un DDoS es esto. Hay muchas conexiones normales, las verdes, y de golpe muchas conexiones maliciosas, las rojas, que no vienen a usar el servicio: vienen a saturarlo. El que sí necesitaba entrar no pasa. Es como un local con la vereda llena de gente que no va a comprar.
+«Un DDoS es esto. Hay conexiones benignas, tráfico legítimo, y conexiones maliciosas que no vienen a usar el servicio: vienen a saturarlo. El que sí necesitaba entrar no pasa.
 
-En una red real esas dos cosas viajan juntas. El detector tiene que separarlas.
+El impacto es el de la derecha: el servicio cae o se pone lento, se pierde disponibilidad, y se afecta la operación.
 
-Los datos son CICIDS2017, tráfico real y público. Me quedé con dos clases: benigno y DDoS. Cada fila es un flujo, el resumen de una conexión, no un paquete suelto.
+Los datos son CICIDS2017, tráfico real y público. Me quedé con dos clases: BENIGNO y DDoS. Cada fila es un flujo, el resumen de una conexión, no un paquete suelto.
 
 También trabajé un segundo escenario, Live: ventanas de unos dos segundos de tráfico capturado. Está en la tesina. No es el resultado con el que cierro.»
 
@@ -90,142 +84,139 @@ También trabajé un segundo escenario, Live: ventanas de unos dos segundos de t
 ## 7. ¿Por qué quantum?
 11:00 · 2 minutos y medio
 
-Señalá las tres cajas: datos, transformación, comparación. No leas la frase «distingue mejor» como un hecho.
+Señalá las tres columnas de izquierda a derecha.
 
-Decilo así:
-«La razón de probarlo no es la velocidad. Es cambiar la forma de comparar.
+«Acá se plantea la hipótesis, y la tesina la pone a prueba. No la doy por cierta.
 
-El tráfico entra como números. Un mapa cuántico los escribe en un estado. La fidelidad estima qué tan parecidos son dos flujos. Con esa tabla de parecidos, un clasificador clásico pone la etiqueta.
+Si cada flujo se escribe como un estado, el parecido entre estados puede ayudar a separar un flujo benigno de un ataque.
 
-El dibujo dice que así se distingue mejor lo normal de lo anómalo. En mi trabajo eso no quedó demostrado. El Random Forest, en el archivo grande, separó mejor. Lo que sí queda es la idea del método: el circuito no nombra el ataque. Mide el parecido.»
+Cómo se prueba: el circuito arma el estado y mide el solapamiento. No etiqueta. Esa tabla de parecidos se la doy a una SVM clásica, y ella dice BENIGNO o DDoS.
+
+Para qué sirve hacerlo ahora: si la computadora cuántica llega a ser útil, este problema ya tiene un camino armado. Y también queda visto qué todavía no deja.
+
+La frase de abajo resume la defensa. El atractivo es futuro. El trabajo es ver, hoy, si ese camino se puede andar.»
 
 ---
 
 ## 8. Nuestra propuesta
-13:30 · 2 minutos
+13:30 · 1 minuto y medio
 
-Señalá el «versus» y después las tres pastillas de abajo.
+«La propuesta es evaluar si un esquema híbrido puede clasificar tráfico BENIGNO o DDoS.
 
-Decilo así:
-«La propuesta es aplicar Quantum Machine Learning a la detección de anomalías en tráfico de red. No reemplacé el modelo clásico. Lo dejé como referencia y al lado armé un híbrido.
+A un lado, la referencia clásica. Al otro, el enfoque cuántico. No es un versus. No compiten en el mismo examen.
 
-Lo que me propuse mirar es lo que dice abajo: la precisión, los tiempos y el ruido. Y hay que decirlo completo: la comparación es descriptiva. Las muestras no son las mismas, los mapas no son los mismos, y con cuatro casos de prueba no se puede elegir un ganador.
+Abajo está lo que me propuse mirar: ver si el esquema se integra, registrar los tiempos y observar el ruido.
 
-El modelo final no es un clasificador variacional. Esa etapa existió y se dejó. El circuito queda fijo. La decisión la toma una máquina de vectores de soporte.»
+El modelo final no es un clasificador variacional. Esa etapa existió y se dejó. El circuito queda fijo. La decisión la toma la SVM.»
 
 ---
 
 ## 9. Camino clásico
-15:30 · 2 minutos
+15:00 · 2 minutos
 
 Señalá datos, Random Forest, resultado.
 
-Decilo así:
-«El camino clásico es un Random Forest. Ve 78 variables numéricas, después hay un escalado y cuatro componentes principales. Cien árboles. Partición 80/20, semilla 42.
+«El camino clásico es un Random Forest. Ve 78 variables. Después hay un escalado y cuatro componentes principales. Cien árboles. Partición 80/20, semilla 42.
 
-Aprende patrones y clasifica: benigno o anómalo. En el dibujo dice normal o anómalo. En el archivo las clases se llaman BENIGNO y DDoS.
+Aprende patrones y clasifica: BENIGNO o DDoS.
 
-Abajo, las tres palabras son justas para este modelo: es robusto, en este archivo tuvo una precisión altísima, y sí aguanta un volumen grande. El cuántico, hoy, no.»
+Abajo, las tres palabras son justas para este modelo, en este archivo: es robusto, tuvo una precisión altísima, y sí aguanta un volumen grande. El cuántico, hoy, no.»
 
 ---
 
 ## 10. Demo clásica
-17:30 · 2 minutos y medio
+17:00 · 2 minutos y medio
 
-Leé los cuatro números y la matriz. Estos sí coinciden con la tesina. 19.532 más 6 más 9 más 25.596 es 45.143, el conjunto de prueba. Seis falsas alarmas y nueve ataques no vistos.
+Los números de esta lámina coinciden con la tesina. Leelos y parate.
 
-Decilo así:
-«Esta es la referencia, sobre 45.143 casos de prueba. Exactitud 0,9997. Precisión 0,9998. Recall 0,9996. F1 0,9997.
+«Estas métricas son sobre 45.143 casos de prueba. El archivo completo, después del filtro, tiene 225.711 registros.
 
-La matriz lo dice en crudo: de los benignos, seis fueron marcados como ataque. De los ataques, nueve no se vieron. El resto está bien.
+Exactitud 0,9997. Precisión 0,9998. Recall 0,9996. F1 0,9997.
 
-El archivo completo, después del filtro, tiene 225.711 filas. Entrenó con 180.568.
+La matriz lo dice en crudo. De los benignos, seis fueron marcados como ataque. De los ataques, nueve no se vieron. El resto está bien. 19.532 más 6 más 9 más 25.596 es 45.143.
 
-Dos cuidados, y sigo. Primero: 685 filas de prueba estaban repetidas en el entrenamiento. Sin duplicados, el F1 sigue en 0,9997. Segundo: esto no es una red en producción, y no es el mismo examen que el de tres características. El bosque ve 78 variables. El circuito ve 3.»
+Dos cuidados, y sigo. Primero: 685 filas de prueba estaban repetidas en el entrenamiento. Sin duplicados, el F1 sigue en 0,9997. Segundo: esto no es una red en producción, y el bosque ve 78 variables. El circuito ve 3. No es el mismo examen.»
 
 Si podés, mostrá una predicción en vivo y volvé a esta lámina. No leas código.
 
 ---
 
 ## 11. Camino cuántico
-20:00 · 3 minutos
+19:30 · 3 minutos
 
-Señalá las cuatro cajas. El circuito del dibujo está simplificado: solo se ven Hadamard.
+Señalá las cuatro cajas. Al final, leé el pie de la lámina. Es lo que te salva si preguntan por el dibujo.
 
-Decilo así:
-«El camino cuántico tiene cuatro pasos.
+«El camino cuántico es un kernel de fidelidad más una SVM clásica.
 
 Primero elijo 3 características. Una por qubit. Tres no es un número mágico: es el tamaño del mapa.
 
-Después las escribo en 3 qubits. El dibujo muestra solo las Hadamard, para que se entienda la superposición. El mapa que corrió en el equipo es más largo: una rotación por cada característica, y un entrelazado solo entre vecinos, el 0 con el 1 y el 1 con el 2. Es un mapa propio, de una capa. No es el ZZFeatureMap.
+Después las escribo en 3 qubits. El dibujo está simplificado. En simulación el mapa es ZZFeatureMap, lineal, con dos repeticiones. En IBM y en SpinQ es otro: una capa, con rotación y entrelazado solo entre vecinos, el 0 con el 1 y el 1 con el 2.
 
-Tercero, la similitud. Cargo una muestra, deshago la otra, y miro cuánta probabilidad hay de volver a cero. Eso llena la matriz. Eso es el kernel de fidelidad.
+Tercero, la similitud. Cargo una muestra, deshago la otra, y miro cuánta probabilidad hay de volver a cero. Eso llena la matriz. Un valor cerca de 1 es muy parecido. Cerca de 0, casi nada.
 
-Cuarto, la SVM clásica lee esa matriz y dice benigno o malicioso. El circuito no clasifica.
-
-La simulación histórica usó otro mapa, el ZZFeatureMap lineal con dos repeticiones, y otra cantidad de datos: 476 de entrenamiento y 120 de prueba. No mezclo esa corrida con la del hardware.»
+Cuarto, la SVM clásica lee esa matriz y dice benigno o malicioso. El circuito no clasifica.»
 
 ---
 
 ## 12. Recorrido del experimento
-23:00 · 2 minutos
+22:30 · 2 minutos
 
-Señalá las tres estaciones. No digas que fue el mismo experimento numérico.
+Señalá las tres tarjetas y las fechas. No digas que SpinQ vino después de IBM.
 
-Decilo así:
-«El recorrido es este: primero simulación, en la compu. Después IBM Quantum, hardware en la nube, el procesador ibm_fez. Después SpinQ Triangulum, el equipo de escritorio, en UNAHUR, entre el 11 y el 14 de agosto.
+«El recorrido es de la simulación al hardware real. Son tres estaciones, no un mismo experimento que se fue moviendo.
 
-Abajo dice “mismo experimento”. Lo digo con precisión: es la misma idea. Estimar un kernel de fidelidad y dejar que una SVM decida. No es el mismo circuito histórico, no puedo mostrar que hayan sido las mismas filas, y las dos máquinas no miden igual.
+Simulación, en la compu.
 
-Por eso no comparo el impacto como si fuera una final. Lo que sí puedo decir es que el esquema salió del software y se ejecutó en dos tecnologías físicas distintas: superconductora, y de resonancia magnética nuclear.»
+IBM Quantum, hardware en la nube. La corrida de CICIDS que quedó es del 1 de septiembre de 2026, en el procesador ibm_fez.
+
+SpinQ Triangulum, hardware local, en UNAHUR. La visita fue del 11 al 14 de agosto de 2026. O sea: SpinQ fue antes que esa corrida de IBM. La flecha no es el calendario.
+
+Abajo está la lectura. La misma idea, no el mismo experimento. Dos tecnologías distintas. Y los límites del hardware de hoy.»
 
 ---
 
-## 13. Demo cuántica
-25:00 · 2 minutos
+## 13. Demo cuántica, simulación
+24:30 · 2 minutos
 
-No leas la precisión, ni el recall, ni la matriz de esta lámina. No cierran con la tesina.
+«Esta lámina es solo simulación. No es el hardware.
 
-La matriz dibujada, 50 y 10 arriba, 8 y 52 abajo, suma 120, pero da otra exactitud, cerca de 0,85, no 0,8333. Y el recall de la tesina es 1: en ese informe no se escapó ningún ataque de la prueba. La precisión es 0,75, no 0,8571. El 0,8571 es el F1.
+Exactitud 0,8333. Precisión 0,7500. Recall 1,0000. F1 0,8571.
 
-Decilo así:
-«Esta lámina corresponde a la simulación, no al hardware. Son 120 casos de prueba, 3 qubits, kernel de fidelidad.
+Son 120 casos de prueba y 476 de entrenamiento. Tres qubits.
 
-Los números que sostengo son los del informe: exactitud 0,8333, precisión 0,7500, recall 1,0000, F1 0,8571.
+El recall 1 quiere decir que, en esa prueba, detectó todos los ataques. La precisión 0,75 quiere decir que también hubo falsas alarmas. La matriz caso por caso no se conservó, por eso no está en la diapo.
 
-El recall 1 quiere decir que, en esa prueba, detectó todos los ataques. La precisión 0,75 quiere decir que también hubo falsas alarmas. La matriz caso por caso no se conservó, así que no la leo de esta diapo.
-
-Y este 0,83 no se resta del resultado físico para decir cuánto “perdió” el equipo. Cambia el mapa y cambia el tamaño de la muestra.»
+Y este 0,83 no se resta del resultado físico para decir cuánto perdió el equipo. Cambia el mapa y cambia el tamaño de la muestra.»
 
 ---
 
 ## 14. Resultados físicos
-27:00 · 2 minutos
+26:30 · 2 minutos y medio
 
-El rango 0,67 a 1,00 son los dos F1 de CICIDS en hardware, redondeados: IBM 0,6667 y SpinQ 1,00. No es un promedio, y no incluye Live.
+Leé las dos tarjetas de la izquierda y enseguida las de abajo. No las dejes sonar a partido.
 
-Decilo así:
-«A la izquierda, el clásico sigue en 0,9997. Abajo, el rango 0,67 a 1,00 no es el rendimiento del método. Son dos corridas retenidas, de cuatro casos cada una, sobre CICIDS.
+«IBM, CICIDS, cuatro casos: F1 0,6667 y exactitud 0,50. Detectó los dos ataques y marcó los dos benignos como ataque. Eso es lo mismo que decir siempre “ataque” en un grupo balanceado de cuatro.
 
-IBM, el 1 de septiembre de 2026: 2 de 4 bien. Exactitud 0,50. F1 0,6667. Los dos benignos salieron como ataque. Eso es lo mismo que decir siempre “ataque” en un grupo balanceado de cuatro. 1024 shots por circuito, que no son 1024 experimentos. 11 segundos de QPU y 86 segundos del tramo cronometrado. Ninguno de los dos es la prueba de punta a punta.
+SpinQ, CICIDS, cuatro casos, en la evaluación que quedó: F1 1,00 y exactitud 1,00. Las cuatro bien.
 
-SpinQ, la evaluación anotada el 14 de agosto: 4 de 4 bien en esa corrida. Exactitud 1,00. F1 1,00. Cerca de una hora para 26 circuitos, sin separar la espera de la medición. Esa hora no se compara con los 11 segundos.
+Con cuatro casos, un acierto mueve la exactitud 25 puntos. Un 1,00 contra un 0,50 no dice qué plataforma detecta mejor. No se elige un ganador.
 
-Con cuatro casos, un acierto mueve la exactitud 25 puntos. Un 1,00 contra un 0,50 no dice qué plataforma detecta mejor.
+A la derecha, los límites. Tres qubits, no más. Las cohortes son chicas. El ruido sí modificó el kernel. Pero en IBM la predicción ya estaba en la referencia local: el error no lo explica solo el equipo.
 
-Live, si lo preguntan: IBM acertó 1 de 4 y SpinQ 2 de 4. Misma lectura.
+Abajo, las tres frases con las que cierro el resultado. En el archivo grande, el clásico responde muy bien. Con cuatro casos se ve que el esquema corre. Queda armado el camino, y visto el límite de hoy.
 
-A la derecha, los límites sí son los del trabajo: tres qubits, ruido, cohortes chicas, y un kernel que se pone caro en cuanto crece la muestra. Por eso el hardware se quedó en 4 y 4.
-
-La frase de abajo la diría así: el clásico mantiene un resultado muy alto en el archivo grande. El cuántico, en estas corridas, no lo alcanza. Lo que se valida es que el pipeline corrió en simulación y en dos equipos reales.»
+Dos datos de tiempo, si preguntan. IBM: 1024 shots por circuito, 11 segundos de QPU y 86 segundos del tramo cronometrado. SpinQ: cerca de una hora para 26 circuitos, sin separar la espera de la medición. Esa hora no se compara con los 11 segundos. Y el 1024 de SpinQ no son 1024 tiros: la lectura es de ensamble.»
 
 ---
 
 ## 15. Gracias
 29:00 · 1 minuto
 
-Decilo así:
-«Gracias por acompañarme en este camino. Al ingeniero Rodrigo Elgueta, a la Universidad Champagnat, a la Universidad Nacional de Hurlingham por el acceso al Triangulum, y a IBM Quantum por la plataforma. Quedo en preguntas.»
+«Gracias por acompañarme en este camino.
+
+Al ingeniero Rodrigo Elgueta, a la Universidad Champagnat, a la Universidad Nacional de Hurlingham por el acceso al Triangulum, y a IBM Quantum por la plataforma.
+
+Quedo en preguntas.»
 
 Y te callás.
 
@@ -234,19 +225,22 @@ Y te callás.
 ## Si te preguntan
 
 **¿Hay ventaja cuántica?**
-No.
+No. El atractivo es a futuro. Esta tesina no la demuestra.
 
 **¿El circuito clasifica?**
-No. Estima similitudes. Clasifica la SVM.
+No. Mide el parecido. Clasifica la SVM.
 
 **¿Es un VQC?**
-No. Fue una etapa anterior. El modelo de la defensa es un kernel de fidelidad más una SVM clásica.
+No. Fue una etapa anterior. Se dejó porque había que reentrenar el circuito en cada vuelta. El modelo de la defensa es un kernel fijo más una SVM clásica. No porque haya ganado en precisión.
 
 **¿SpinQ le ganó a IBM?**
-No se puede decir. Cuatro casos, máquinas distintas, filas que no puedo mostrar que sean las mismas.
+No se puede decir. Cuatro casos, máquinas distintas, y no puedo mostrar que hayan sido las mismas filas.
 
 **¿Por qué cuatro y cuatro?**
 Porque el kernel compara pares y el costo crece con el cuadrado. Alcanza para ver que corre. No alcanza para medir poder predictivo.
+
+**¿Y Live?**
+Está en la tesina. IBM acertó 1 de 4, F1 0,40. SpinQ acertó 2 de 4, F1 0,6667. Misma lectura: no rankea plataformas.
 
 **¿El 0,9997 es trampa por los duplicados?**
 Había 685 filas de prueba repetidas en el entrenamiento. Sin duplicados, el F1 sigue en 0,9997.
