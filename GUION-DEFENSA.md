@@ -32,11 +32,15 @@ La frase de abajo es la que importa. Esta tesina prueba una sola: la seguridad. 
 
 Señalá primero el bit, después el qubit.
 
-«Un bit es como un interruptor. Está apagado o está prendido. Cero o uno. No hay otra.
+«Un bit es seguro. Si está en cero, es cero. Cada vez que lo mirás, te dice lo mismo.
 
-Un qubit, antes de mirarlo, puede ser una mezcla de las dos cosas. Cuando lo mirás, te responde una sola: cero o uno. No es una moneda parada de canto. Es otra forma de guardar la pregunta, hasta que la preguntás.
+La computadora cuántica no trabaja así. Trabaja con probabilidades.
 
-Con eso alcanza por ahora. Más adelante van a aparecer dos máquinas que miran ese resultado de distinta manera. Hoy no hace falta el detalle.»
+Un qubit, antes de mirarlo, no tiene una respuesta fija. Tiene chances. Por ejemplo: 70% de salir cero y 30% de salir uno. Eso es un ejemplo para entenderlo, no un número de la tesina.
+
+Lo mirás una vez y sale una sola de las dos. Lo preparás igual y lo mirás muchas veces, y no sale siempre lo mismo: se reparte según esa probabilidad.
+
+Esa es la diferencia. La computadora clásica es segura. La cuántica es probabilística.»
 
 ---
 
